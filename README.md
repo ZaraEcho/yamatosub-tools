@@ -28,5 +28,7 @@
 ## 仓库内的开源工具
 
 - [WebVTT 转 SRT 命令行工具](tools/vtt-to-srt/README.md) 使用 Node.js 转换本地字幕文件。指南列出了转换保留与丢失的信息，并提供可复现的输入、输出样例。
+- [SRT 字幕检查](tools/srt-check/README.md) 检查格式、编号、字幕乱序和时间重叠，并报告问题行号。
+- [SRT 时间轴平移](tools/srt-shift/README.md) 按毫秒将整份字幕提前或延后，保留字幕文本和时长。
 
 命令行工具采用 [MIT 许可证](LICENSE)。大和字幕 Logo 用于标识品牌，不在软件许可证的授权范围内。

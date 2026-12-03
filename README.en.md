@@ -28,5 +28,7 @@ YamatoSub is an online subtitle platform for video creators, translators, and ed
 ## Open-source tools in this repository
 
 - [WebVTT to SRT CLI](tools/vtt-to-srt/README.en.md) converts local subtitle files with Node.js. The guide shows what conversion preserves, what it drops, and a reproducible input/output example.
+- [SRT checker](tools/srt-check/README.en.md) reports formatting, numbering, timing order, and overlaps with file line numbers.
+- [SRT timing shift](tools/srt-shift/README.en.md) moves every cue by a fixed millisecond offset while preserving the text and duration.
 
 The CLI is available under the [MIT License](LICENSE). The YamatoSub logo identifies the project and is outside the software license.
