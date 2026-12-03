@@ -4,6 +4,15 @@ Converting WebVTT to SRT typically preserves cue start times, end times, and sub
 
 [Convert VTT and SRT online with YamatoSub](https://www.yamatosub.com/en/tools/srt-vtt-converter) · [简体中文](README.md)
 
+## Run locally
+
+Requires Node.js 22 or newer. The CLI reads a local UTF-8 WebVTT file and writes a new file. It reports an error if the destination already exists. It skips comments, style blocks, regions, and cue settings. Inline cue markup is copied as-is, so check subtitles containing WebVTT-specific markup in your target player.
+
+```sh
+node tools/vtt-to-srt/convert.mjs tools/vtt-to-srt/examples/sample.vtt ./sample.srt
+node --test tools/vtt-to-srt/convert.test.mjs
+```
+
 ## Example input and output
 
 | File | First cue timing | Cue identifier |
